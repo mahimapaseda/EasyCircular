@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "thesis" / "figures"
 ROUGE = ROOT / "docs" / "evaluation" / "rouge-report.json"
+ROUGE_LLM = ROOT / "docs" / "evaluation" / "rouge-report-llm.json"
 SAMPLE = ROOT / "scripts" / "sample-evaluation.json"
 
 WHITE = (255, 255, 255)
@@ -159,6 +160,30 @@ def render_rouge() -> Path:
     )
 
 
+def render_rouge_compare() -> Path | None:
+    if not ROUGE_LLM.exists():
+        return None
+    fallback = json.loads(ROUGE.read_text(encoding="utf-8"))
+    llm = json.loads(ROUGE_LLM.read_text(encoding="utf-8"))
+    fb_by_id = {d["id"]: d for d in fallback.get("docs") or []}
+    llm_by_id = {d["id"]: d for d in llm.get("docs") or []}
+    ids = [doc_id for doc_id in fb_by_id if doc_id in llm_by_id]
+    cats = ids + ["macro"]
+    fb_l = [float(fb_by_id[i]["rougeL"]["f1"]) for i in ids] + [float(fallback["macro"]["rougeL_f1"])]
+    llm_l = [float(llm_by_id[i]["rougeL"]["f1"]) for i in ids] + [float(llm["macro"]["rougeL_f1"])]
+    model = llm.get("model") or "LLM"
+    return grouped_bars(
+        f"ROUGE-L F1: extractive fallback vs {model} (leave-one-out)",
+        cats,
+        [
+            ("Extractive fallback", fb_l, R1),
+            (f"LLM ({model})", llm_l, ACT_C),
+        ],
+        "eval-rouge-compare.png",
+        y_max=0.5,
+    )
+
+
 def render_sample_eval() -> Path:
     data = json.loads(SAMPLE.read_text(encoding="utf-8"))
     items = data[:8]
@@ -222,6 +247,9 @@ def main() -> int:
         render_rouge(),
         render_sample_eval(),
     ]
+    compare = render_rouge_compare()
+    if compare:
+        written.append(compare)
     for path in written:
         print(f"Wrote {path}")
     return 0

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generate EasyCircular IEEE conference paper from YAML + official template.
 
-Supports A4 (legacy) and US Letter (ICAC-revised) builds.
-Letter body is Sinhala with English title/abstract/keywords/headings.
+Supports A4 (legacy), US Letter, and A4 ICAC-revised builds.
+Revised/Letter body is Sinhala with English title/abstract/keywords/headings.
 """
 
 from __future__ import annotations
@@ -29,6 +29,7 @@ TEMPLATE_A4 = CONF / "conference-template-a4.docx"
 TEMPLATE_LETTER = CONF / "conference-template-letter.docx"
 CONTENT_A4 = CONF / "content.yaml"
 CONTENT_LETTER = CONF / "content-letter-en.yaml"
+CONTENT_REVISED = CONF / "content-revised-si.yaml"
 
 OUTPUT_A4 = CONF / "EasyCircular-Conference-Paper.docx"
 OUTPUT_A4_BLIND = CONF / "EasyCircular-Conference-Paper-Blind.docx"
@@ -37,6 +38,10 @@ OUTPUT_A4_PDF = CONF / "EasyCircular-Conference-Paper.pdf"
 OUTPUT_LETTER = CONF / "EasyCircular-Conference-Paper-Letter.docx"
 OUTPUT_LETTER_BLIND = CONF / "EasyCircular-Conference-Paper-Letter-Blind.docx"
 OUTPUT_LETTER_PDF = CONF / "EasyCircular-Conference-Paper-Letter.pdf"
+
+OUTPUT_REVISED = CONF / "EasyCircular-Conference-Paper-Revised.docx"
+OUTPUT_REVISED_BLIND = CONF / "EasyCircular-Conference-Paper-Revised-Blind.docx"
+OUTPUT_REVISED_PDF = CONF / "EasyCircular-Conference-Paper-Revised.pdf"
 
 OOXML_PATCHES = [
     (
@@ -446,13 +451,27 @@ def main() -> int:
     parser.add_argument(
         "--letter",
         action="store_true",
-        help="Build US Letter English revised paper (content-letter-en.yaml)",
+        help="Build US Letter paper (content-letter-en.yaml)",
+    )
+    parser.add_argument(
+        "--revised",
+        action="store_true",
+        help="Build A4 ICAC-revised paper (content-revised-si.yaml)",
     )
     parser.add_argument("--blind", action="store_true", help="Omit author names (double-blind review)")
     parser.add_argument("--no-pdf", action="store_true", help="Skip PDF export")
     args = parser.parse_args()
 
-    if args.letter:
+    if args.letter and args.revised:
+        print("Choose only one of --letter or --revised")
+        return 1
+
+    if args.revised:
+        template_path = TEMPLATE_A4
+        content_path = CONTENT_REVISED
+        output = OUTPUT_REVISED_BLIND if args.blind else OUTPUT_REVISED
+        pdf_path = OUTPUT_REVISED_PDF
+    elif args.letter:
         template_path = TEMPLATE_LETTER
         content_path = CONTENT_LETTER
         output = OUTPUT_LETTER_BLIND if args.blind else OUTPUT_LETTER

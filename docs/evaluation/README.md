@@ -12,7 +12,13 @@ From the repo root, with the AI service virtualenv active:
 npm run evaluate:rouge
 ```
 
-Writes [`rouge-report.json`](./rouge-report.json). Add `--llm` (via `python scripts/evaluate_rouge.py --llm`) to score the configured LLM instead of extractive fallback.
+Writes [`rouge-report.json`](./rouge-report.json). Score the local LLM with leave-one-out few-shot (own gold excluded from the prompt):
+
+```bash
+python scripts/evaluate_rouge.py --llm --provider ollama --out docs/evaluation/rouge-report-llm.json
+```
+
+That writes [`rouge-report-llm.json`](./rouge-report-llm.json) without overwriting the fallback report. `--provider ollama` overrides `ai-service/.env` so circular text stays on the host.
 
 | File | Circular |
 |------|----------|

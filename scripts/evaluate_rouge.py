@@ -3,16 +3,21 @@
 
 Usage (from repo root, AI venv active):
     python scripts/evaluate_rouge.py
-    python scripts/evaluate_rouge.py --llm
+    python scripts/evaluate_rouge.py --llm --provider ollama --out docs/evaluation/rouge-report-llm.json
     npm run evaluate:rouge
+
+LLM runs are leave-one-out: the circular being scored is removed from the
+few-shot pool, so the model never sees its own reference summary.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -23,7 +28,23 @@ REPORT_PATH = ROOT / "docs" / "evaluation" / "rouge-report.json"
 
 sys.path.insert(0, str(AI))
 
-from app.summarize import fallback_summarize, summarize_text  # noqa: E402
+
+def _apply_provider_override(provider: str | None, model: str | None) -> None:
+    """Set LLM env after dotenv so a local Ollama run does not use cloud keys."""
+    if not provider:
+        return
+    os.environ["LLM_PROVIDER"] = provider
+    if provider == "ollama":
+        os.environ["OLLAMA_MODEL"] = model or os.environ.get("OLLAMA_MODEL") or "llama3.2:3b"
+    elif model:
+        os.environ["LLM_MODEL"] = model
+
+
+def _import_summarize():
+    from app import summarize as summarize_module
+    from app.summarize import fallback_summarize, summarize_text
+
+    return summarize_module, fallback_summarize, summarize_text
 
 
 def tokenize(text: str) -> list[str]:
@@ -104,28 +125,59 @@ def load_gold_examples() -> list[dict]:
     return examples
 
 
-def evaluate(*, use_llm: bool) -> list[dict]:
+def _fallback_reason(llm_error: str | None) -> str | None:
+    if not llm_error:
+        return None
+    if ": discarded LLM summary" in llm_error:
+        return llm_error.split(":", 1)[0].strip()
+    return "llm-error"
+
+
+def evaluate(*, use_llm: bool, summarize_module, fallback_summarize, summarize_text) -> list[dict]:
     rows: list[dict] = []
-    for example in load_gold_examples():
-        text = str(example.get("source_excerpt") or "")
-        gold = example.get("gold") or {}
-        if use_llm:
-            result = summarize_text(text, [], filename=f"{example.get('id')}.pdf")
-            summary = result.get("summary") or {}
-            mode = (result.get("processingMeta") or {}).get("mode")
-        else:
-            summary = fallback_summarize(text, [], filename=f"{example.get('id')}.pdf")
-            mode = "fallback"
-        candidate = summary_blob(summary)
-        reference = summary_blob(gold)
-        row = {
-            "id": example.get("id"),
-            "mode": mode,
-            "rouge1": rouge_n(candidate, reference, 1),
-            "rouge2": rouge_n(candidate, reference, 2),
-            "rougeL": rouge_l(candidate, reference),
-        }
-        rows.append(row)
+    examples = load_gold_examples()
+    full_pool = list(summarize_module._load_fewshot_examples()) if use_llm else []
+    original_loader = summarize_module._load_fewshot_examples
+    try:
+        for example in examples:
+            text = str(example.get("source_excerpt") or "")
+            gold = example.get("gold") or {}
+            example_id = example.get("id")
+            started = time.perf_counter()
+            extra: dict = {}
+            if use_llm:
+                held_out = [ex for ex in full_pool if ex.get("id") != example_id]
+                summarize_module._load_fewshot_examples = lambda pool=held_out: pool
+                result = summarize_text(text, [], filename=f"{example_id}.pdf")
+                summary = result.get("summary") or {}
+                meta = result.get("processingMeta") or {}
+                mode = meta.get("mode")
+                llm_error = meta.get("llmError")
+                extra = {
+                    "model": meta.get("model"),
+                    "provider": meta.get("provider"),
+                    "llmError": llm_error,
+                    "fallbackReason": _fallback_reason(llm_error) if mode != "llm" else None,
+                    "guardrailWarnings": len(result.get("guardrailWarnings") or []),
+                }
+            else:
+                summary = fallback_summarize(text, [], filename=f"{example_id}.pdf")
+                mode = "fallback"
+            candidate = summary_blob(summary)
+            reference = summary_blob(gold)
+            row = {
+                "id": example_id,
+                "mode": mode,
+                "seconds": round(time.perf_counter() - started, 2),
+                **extra,
+                "rouge1": rouge_n(candidate, reference, 1),
+                "rouge2": rouge_n(candidate, reference, 2),
+                "rougeL": rouge_l(candidate, reference),
+            }
+            rows.append(row)
+            print(f"  scored {example_id} mode={mode} ({row['seconds']}s)", flush=True)
+    finally:
+        summarize_module._load_fewshot_examples = original_loader
     return rows
 
 
@@ -135,6 +187,14 @@ def mean_f1(rows: list[dict], key: str) -> float:
     return sum(row[key]["f1"] for row in rows) / len(rows)
 
 
+def macro(rows: list[dict]) -> dict[str, float]:
+    return {
+        "rouge1_f1": round(mean_f1(rows, "rouge1"), 4),
+        "rouge2_f1": round(mean_f1(rows, "rouge2"), 4),
+        "rougeL_f1": round(mean_f1(rows, "rougeL"), 4),
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="ROUGE vs few-shot gold summaries")
     parser.add_argument(
@@ -142,25 +202,61 @@ def main() -> int:
         action="store_true",
         help="Use the configured LLM (otherwise extractive fallback)",
     )
+    parser.add_argument(
+        "--provider",
+        choices=["ollama", "openai", "gemini", "groq"],
+        help="Override LLM_PROVIDER from ai-service/.env for this run",
+    )
+    parser.add_argument(
+        "--model",
+        help="Override the model name for the chosen provider (Ollama default llama3.2:3b)",
+    )
+    parser.add_argument("--out", type=Path, default=REPORT_PATH, help="Report JSON path")
     args = parser.parse_args()
 
-    rows = evaluate(use_llm=args.llm)
+    # Load .env first, then override provider so --provider ollama stays local.
+    import app.config  # noqa: F401
+
+    _apply_provider_override(args.provider, args.model)
+    summarize_module, fallback_summarize, summarize_text = _import_summarize()
+
+    rows = evaluate(
+        use_llm=args.llm,
+        summarize_module=summarize_module,
+        fallback_summarize=fallback_summarize,
+        summarize_text=summarize_text,
+    )
     if not rows:
         print("No gold few-shot files found in", FEWSHOT_DIR)
         return 1
 
-    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    report = {
+    report_path = args.out if args.out.is_absolute() else ROOT / args.out
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report: dict = {
         "mode": "llm" if args.llm else "fallback",
         "count": len(rows),
-        "macro": {
-            "rouge1_f1": round(mean_f1(rows, "rouge1"), 4),
-            "rouge2_f1": round(mean_f1(rows, "rouge2"), 4),
-            "rougeL_f1": round(mean_f1(rows, "rougeL"), 4),
-        },
-        "docs": rows,
+        "macro": macro(rows),
     }
-    REPORT_PATH.write_text(json.dumps(report, indent=2), encoding="utf-8")
+    if args.llm:
+        served = [row for row in rows if row["mode"] == "llm"]
+        reasons = Counter(row.get("fallbackReason") for row in rows if row["mode"] != "llm")
+        report.update(
+            {
+                "protocol": "leave-one-out few-shot (own gold excluded from prompt)",
+                "provider": os.environ.get("LLM_PROVIDER"),
+                "model": os.environ.get("OLLAMA_MODEL")
+                if os.environ.get("LLM_PROVIDER") == "ollama"
+                else os.environ.get("LLM_MODEL"),
+                "served_llm": len(served),
+                "fell_back": len(rows) - len(served),
+                "fallback_reasons": {str(k): v for k, v in reasons.items()},
+                "macro_as_served": macro(rows),
+                "macro_llm_only": macro(served) if served else None,
+                "mean_seconds": round(sum(row["seconds"] for row in rows) / len(rows), 2),
+            }
+        )
+    report["docs"] = rows
+    report_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
 
     print(f"Gold docs: {len(rows)}  mode={report['mode']}")
     print(
@@ -177,7 +273,12 @@ def main() -> int:
             f"RL={row['rougeL']['f1']:.3f} "
             f"({row['mode']})"
         )
-    print("Wrote", REPORT_PATH)
+    if args.llm:
+        print(
+            f"Served LLM: {report['served_llm']}/{len(rows)}  "
+            f"fell back: {report['fell_back']}  reasons={report['fallback_reasons']}"
+        )
+    print("Wrote", report_path)
     return 0
 
 

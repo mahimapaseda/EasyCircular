@@ -15,6 +15,7 @@
     "generate:user-manual": "python scripts/generate_user_manual.py",
     "generate:conference-paper": "python scripts/generate_conference_paper.py",
     "generate:conference-paper:letter": "python scripts/generate_conference_paper.py --letter",
+    "generate:conference-paper:revised": "python scripts/generate_conference_paper.py --revised",
     "generate:poster": "python scripts/generate_poster.py"
   }
 }

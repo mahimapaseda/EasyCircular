@@ -8,28 +8,26 @@
     "title": "MOE Circular 10/2026: Establishing 'Collective Circles' to eradicate all types of toxic drugs, alco...",
     "entityCounts": {
       "LAW": 6,
-      "ORG": 45,
-      "DATE": 2,
-      "PERSON": 1
+      "ORG": 21,
+      "DATE": 2
     },
     "fallbackActions": 6,
     "llmMode": "fallback",
     "llmCirc": "10/2026",
     "llmTitle": "MOE Circular 10/2026: Establishing 'Collective Circles' to eradicate all types of toxic dr",
-    "llmError": "LLM returned a response that could not be parsed as JSON."
+    "llmError": "APIStatusError: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'meta/llama-3.1-8b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer availab"
   },
   {
     "file": "12-2026-En-1.txt",
-    "chars": 130029,
+    "chars": 129045,
     "lang": "en",
     "circularNo": "12/2026",
     "subjectOk": true,
     "title": "MOE Circular 12/2026: Delegation of Powers on financial control in terms of Financial Regulation 13...",
     "entityCounts": {
-      "ORG": 64,
+      "ORG": 29,
       "LAW": 23,
-      "DATE": 23,
-      "PERSON": 3
+      "DATE": 7
     },
     "fallbackActions": 6,
     "llmMode": "skipped (long doc)",
@@ -46,15 +44,14 @@
     "title": "MOE Circular 15/2026: Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be cele...",
     "entityCounts": {
       "LAW": 2,
-      "ORG": 17,
-      "DATE": 5,
-      "PERSON": 1
+      "ORG": 9,
+      "DATE": 4
     },
     "fallbackActions": 6,
-    "llmMode": "llm",
-    "llmCirc": "15 /2026",
-    "llmTitle": "MOE Circular 15/2026: Vesak Week Programme",
-    "llmError": null
+    "llmMode": "fallback",
+    "llmCirc": "15/2026",
+    "llmTitle": "MOE Circular 15/2026: Vesak Week of the Sri Buddha Years 2570 Actions have been arranged t",
+    "llmError": "APIStatusError: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'meta/llama-3.1-8b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer availab"
   },
   {
     "file": "23-2026-En.txt",
@@ -62,16 +59,16 @@
     "lang": "en",
     "circularNo": "23/2026",
     "subjectOk": true,
-    "title": "MOE Circular 23/2026: Schools/Institutions under the Central Government - 2027",
+    "title": "MOE Circular 23/2026: Register of the officers who served for more than 06 years in Education, High...",
     "entityCounts": {
       "ORG": 11,
       "DATE": 1
     },
-    "fallbackActions": 2,
-    "llmMode": "llm",
-    "llmCirc": "Annexure 02/03",
-    "llmTitle": "Register of Officers with Longest Period of Service in Sri Lanka Education Administrative ",
-    "llmError": null
+    "fallbackActions": 6,
+    "llmMode": "fallback",
+    "llmCirc": null,
+    "llmTitle": "MOE circular summary",
+    "llmError": "APIStatusError: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'meta/llama-3.1-8b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer availab"
   },
   {
     "file": "44-2006i-En-1.txt",
@@ -82,33 +79,31 @@
     "title": "MOE Circular 44/2006: Providing a Financial Incentive for Principals and Teachers serving in diffic...",
     "entityCounts": {
       "LAW": 3,
-      "ORG": 9,
-      "DATE": 2,
-      "PERSON": 1
+      "ORG": 6,
+      "DATE": 2
     },
     "fallbackActions": 1,
-    "llmMode": "llm",
-    "llmCirc": "ED/02/29/02/02/36",
-    "llmTitle": "MOE Circular 2006/44(i): Financial Incentive for Principals and Teachers in Difficult Scho",
-    "llmError": null
+    "llmMode": "fallback",
+    "llmCirc": "2006/44(i)",
+    "llmTitle": "MOE Circular 2006/44(i): Providing a Financial Incentive for Principals and Teachers servi",
+    "llmError": "APIStatusError: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'meta/llama-3.1-8b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer availab"
   },
   {
     "file": "44-2025-En.txt",
-    "chars": 5969,
+    "chars": 5968,
     "lang": "en",
     "circularNo": "44/2025",
     "subjectOk": true,
-    "title": "MOE Circular 44/2025: Duty Hours of Non-academic Staff employed _at National Schools, National Coll...",
+    "title": "MOE Circular 44/2025: Duty Hours of Non-academic Staff employed at National Schools, National Colle...",
     "entityCounts": {
-      "ORG": 49,
+      "ORG": 31,
       "LAW": 5,
-      "DATE": 1,
-      "PERSON": 1
+      "DATE": 1
     },
     "fallbackActions": 6,
     "llmMode": "fallback",
     "llmCirc": "44/2025",
     "llmTitle": "MOE Circular 44/2025: Duty Hours of Non-academic Staff employed at National Schools, Natio",
-    "llmError": "LLM returned a response that could not be parsed as JSON."
+    "llmError": "APIStatusError: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'meta/llama-3.1-8b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer availab"
   }
 ]

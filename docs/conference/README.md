@@ -1,22 +1,25 @@
 # EasyCircular IEEE Conference Paper
 
-Two builds are supported:
+Three builds are supported:
 
 | Build | Template | Content | Body language |
 |-------|----------|---------|---------------|
-| **Letter (recommended for resubmission)** | `conference-template-letter.docx` | `content-letter-en.yaml` | English headings + Sinhala body |
+| **A4 revised (recommended for resubmission)** | `conference-template-a4.docx` | `content-revised-si.yaml` | English headings + Sinhala body |
+| Letter | `conference-template-letter.docx` | `content-letter-en.yaml` | English headings + Sinhala body |
 | A4 (legacy) | `conference-template-a4.docx` | `content.yaml` | English headings + Sinhala body |
 
-The Letter build revises claims for peer-review feedback: ROUGE is reported for the extractive fallback only, evaluation limits are stated openly, and figure/table references match the assets below.
+The revised A4 build answers ICAC2026 reviews: fallback and leave-one-out llama3.2:3b ROUGE, counted guardrail fallbacks, aligned Fig. 1–5 / TABLE I–V, and honest evaluation limits.
 
 ## Output
 
 | File | Description |
 |------|-------------|
+| `EasyCircular-Conference-Paper-Revised.docx` | A4 ICAC-revised paper (Sinhala body) |
+| `EasyCircular-Conference-Paper-Revised-Blind.docx` | Double-blind A4 revised copy |
+| `EasyCircular-Conference-Paper-Revised.pdf` | Optional PDF (Windows + Word) |
 | `EasyCircular-Conference-Paper-Letter.docx` | US Letter revised paper (Sinhala body) |
-| `EasyCircular-Conference-Paper-Letter-Blind.docx` | Double-blind Letter copy |
-| `EasyCircular-Conference-Paper-Letter.pdf` | Optional PDF (Windows + Word) |
 | `EasyCircular-Conference-Paper.docx` | Legacy A4 Sinhala-body paper |
+| `content-revised-si.yaml` | Revised A4 source (EN abstract + SI body) |
 | `content-letter-en.yaml` | Letter source (EN abstract + SI body) |
 | `content.yaml` | Legacy A4 source |
 
@@ -38,30 +41,31 @@ The Letter build revises claims for peer-review feedback: ROUGE is reported for 
 | Fig. 2 Architecture | III |
 | Fig. 3 Algorithm flowchart | III |
 | Fig. 4 Summary UI | IV |
-| Fig. 5 ROUGE F1 chart (fallback) | IV |
+| Fig. 5 ROUGE-L fallback vs LLM | IV |
 | TABLE I Survey findings | III |
 | TABLE II Technology stack | III |
 | TABLE III Latency | IV |
-| TABLE IV ROUGE by circular (fallback) | IV |
+| TABLE IV ROUGE by circular (fallback vs LLM) | IV |
 | TABLE V Automated tests | IV |
 
 ## Generate
 
 ```powershell
-# US Letter revised paper, Sinhala body (named + PDF if Word available)
+# A4 ICAC-revised paper, Sinhala body
+npm run generate:conference-paper:revised
+python scripts/generate_conference_paper.py --revised --blind --no-pdf
+
+# US Letter revised paper
 npm run generate:conference-paper:letter
 
-# Double-blind Letter copy
-python scripts/generate_conference_paper.py --letter --blind --no-pdf
-
-# Legacy A4 Sinhala-body paper
+# Legacy A4 paper
 npm run generate:conference-paper
 ```
 
 ## Checklist
 
 - [ ] Replace `[email placeholder]` on author lines
-- [ ] Confirm Letter page size (8.5 × 11 in)
+- [ ] Confirm A4 page size (8.27 × 11.69 in) for the revised build
 - [ ] Confirm Fig. 1–5 and TABLE I–V appear once each
-- [ ] Confirm abstract reports ROUGE macros and N=6 fallback-only framing
+- [ ] Confirm abstract reports fallback and LLM ROUGE macros and 1/6 guardrail fallback
 - [ ] No leftover IEEE template boilerplate
