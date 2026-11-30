@@ -30,3 +30,32 @@ That writes [`rouge-report-llm.json`](./rouge-report-llm.json) without overwriti
 | `44-2025.json` | Duty hours |
 
 These are helper scores. Always treat the original PDF as the legal source.
+
+## Human factual-accuracy check
+
+ROUGE does not say whether a summary is true. [`scripts/factcheck.py`](../../scripts/factcheck.py) has annotators judge every summary statement against the source excerpt the system was given.
+
+1. Save the summaries being judged (the fallback run is deterministic; the LLM run is not, so keep its output):
+
+   ```bash
+   python scripts/evaluate_rouge.py --save-summaries --out docs/evaluation/factcheck/run-fallback.json
+   python scripts/evaluate_rouge.py --llm --provider ollama --save-summaries --out docs/evaluation/factcheck/run-llm.json
+   ```
+
+2. Build one workbook per annotator (needs `openpyxl`):
+
+   ```bash
+   python scripts/factcheck.py build --annotators A B C
+   ```
+
+   Statements from both systems are merged and shuffled per circular, so annotators cannot tell which system wrote them. Send each person only their `sheets/annotator-*.xlsx`; `key.json` maps statements back to systems and must not be shared.
+
+3. Each annotator labels every statement independently as Supported, Partially supported, Not in source, or Contradicts source, with an error type for the last two.
+
+4. Put the filled workbooks back in `factcheck/sheets/` and score them:
+
+   ```bash
+   python scripts/factcheck.py score
+   ```
+
+   Writes `factcheck/factcheck-report.json`: per system, the share of supported statements and of summaries with no unsupported fact, error types, LLM errors the guardrails caught or missed, and pairwise Cohen's kappa (plus Fleiss' kappa for three or more annotators). Consensus is the majority label, with ties going to the more severe label.

@@ -1,0 +1,325 @@
+{
+  "mode": "fallback",
+  "count": 6,
+  "macro": {
+    "rouge1_f1": 0.4247,
+    "rouge2_f1": 0.217,
+    "rougeL_f1": 0.2928
+  },
+  "docs": [
+    {
+      "id": "10-2026",
+      "mode": "fallback",
+      "seconds": 0.0,
+      "rouge1": {
+        "precision": 0.5486725663716814,
+        "recall": 0.3712574850299401,
+        "f1": 0.44285714285714284
+      },
+      "rouge2": {
+        "precision": 0.26785714285714285,
+        "recall": 0.18072289156626506,
+        "f1": 0.21582733812949642
+      },
+      "rougeL": {
+        "precision": 0.336283185840708,
+        "recall": 0.2275449101796407,
+        "f1": 0.27142857142857146
+      },
+      "source": "Circular No.- 10/2026\nAll Provincial Education Secretaries\nCommissioner General of Examinations\nAll Provincial Directors of Education\nAll Zonal Directors of Education\nAll Divisional Directors of Education\nEstablishing 'Collective Circles' to eradicate all types of toxic drugs, alcohol and tobacco-related products from Educational Institutions under the state policy of creating a 'Drug-free Country with a Joyful Tomorrow'.\nThe provisions of this circular shall be prevailed beyond Circular No. 35/2023 issued on establishing 'School Friendly Forums'.\nThe use, sale, promotion of legal or illegal or toxic drugs, alcohol, narcotics and related products are strictly prohibited within institutional premises.",
+      "summary": {
+        "circularNumber": "10/2026",
+        "issuedDate": null,
+        "issuedBy": null,
+        "targetAudience": "All Provincial Education Secretaries, Commissioner General of Examinations, All Provincial Directors of Education, All Zonal Directors of Education, All Divisional Directors of Education",
+        "effectiveDate": null,
+        "title": "MOE Circular 10/2026: Establishing 'Collective Circles' to eradicate all types of toxic drugs, alco...",
+        "sections": [
+          {
+            "heading": "Purpose",
+            "content": "Establishing 'Collective Circles' to eradicate all types of toxic drugs, alcohol and tobacco-related products from Educational Institutions under the state policy of creating a 'Drug-free Country with a Joyful Tomorrow'."
+          },
+          {
+            "heading": "Target audience",
+            "content": "\u2022 All Provincial Education Secretaries\n\u2022 Commissioner General of Examinations\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 All Divisional Directors of Education"
+          },
+          {
+            "heading": "Key requirements",
+            "content": "\u2022 The provisions of this circular shall be prevailed beyond Circular No 35/2023 issued on establishing 'School Friendly Forums'."
+          }
+        ],
+        "actionItems": [
+          "The provisions of this circular shall be prevailed beyond Circular No 35/2023 issued on establishing 'School Friendly Forums'."
+        ],
+        "rawMarkdown": "# MOE Circular 10/2026: Establishing 'Collective Circles' to eradicate all types of toxic drugs, alco...\n\n**Circular Number:** 10/2026\n**Target Audience:** All Provincial Education Secretaries, Commissioner General of Examinations, All Provincial Directors of Education, All Zonal Directors of Education, All Divisional Directors of Education\n\n## Purpose\nEstablishing 'Collective Circles' to eradicate all types of toxic drugs, alcohol and tobacco-related products from Educational Institutions under the state policy of creating a 'Drug-free Country with a Joyful Tomorrow'.\n\n## Target audience\n\u2022 All Provincial Education Secretaries\n\u2022 Commissioner General of Examinations\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 All Divisional Directors of Education\n\n## Key requirements\n\u2022 The provisions of this circular shall be prevailed beyond Circular No 35/2023 issued on establishing 'School Friendly Forums'.\n\n## Action items\n- The provisions of this circular shall be prevailed beyond Circular No 35/2023 issued on establishing 'School Friendly Forums'.",
+        "mode": "fallback",
+        "language": "en",
+        "translations": {}
+      }
+    },
+    {
+      "id": "12-2026",
+      "mode": "fallback",
+      "seconds": 0.0,
+      "rouge1": {
+        "precision": 0.46153846153846156,
+        "recall": 0.38848920863309355,
+        "f1": 0.421875
+      },
+      "rouge2": {
+        "precision": 0.1724137931034483,
+        "recall": 0.14492753623188406,
+        "f1": 0.15748031496062995
+      },
+      "rougeL": {
+        "precision": 0.26495726495726496,
+        "recall": 0.22302158273381295,
+        "f1": 0.2421875
+      },
+      "source": "Circular Number : 12/2026\nAll Additional Secretaries / Chief Financial Officers / Director General (Planning)\nSecretary General, Sri Lanka National Commission for UNESCO\nAll Chief Accountants\nAll Provincial Directors of Education\nAll Zonal Directors of Education\nHeads of All National College of Education\nDelegation of Powers on financial control in terms of Financial Regulation 135 - Year 2026\nA schedule of delegation of functions (Annexure 1) is attached for Sec.135 under Expenditure Head 126.\nThese financial powers shall come into force from 01.01.2026.",
+      "summary": {
+        "circularNumber": "12/2026",
+        "issuedDate": "01.01.2026",
+        "issuedBy": null,
+        "targetAudience": "All Additional Secretaries / Chief Financial Officers / Director General (Planning), Secretary General, Sri Lanka National Commission for UNESCO, All Chief Accountants, All Provincial Directors of Education, All Zonal Directors of Education, Heads of All National College of Education",
+        "effectiveDate": null,
+        "title": "MOE Circular 12/2026: Delegation of Powers on financial control in terms of Financial Regulation 13...",
+        "sections": [
+          {
+            "heading": "Purpose",
+            "content": "Delegation of Powers on financial control in terms of Financial Regulation 135 - Year 2026 A schedule of delegation of functions (Annexure 1) is attached for Sec.135 under Expenditure Head 126."
+          },
+          {
+            "heading": "Target audience",
+            "content": "\u2022 All Additional Secretaries / Chief Financial Officers / Director General (Planning)\n\u2022 Secretary General, Sri Lanka National Commission for UNESCO\n\u2022 All Chief Accountants\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 Heads of All National College of Education"
+          },
+          {
+            "heading": "Key requirements",
+            "content": "\u2022 These financial powers shall come into force from 01.01.2026."
+          },
+          {
+            "heading": "Deadlines and dates",
+            "content": "\u2022 01.01.2026"
+          }
+        ],
+        "actionItems": [
+          "These financial powers shall come into force from 01.01.2026."
+        ],
+        "rawMarkdown": "# MOE Circular 12/2026: Delegation of Powers on financial control in terms of Financial Regulation 13...\n\n**Circular Number:** 12/2026\n**Issued Date:** 01.01.2026\n**Target Audience:** All Additional Secretaries / Chief Financial Officers / Director General (Planning), Secretary General, Sri Lanka National Commission for UNESCO, All Chief Accountants, All Provincial Directors of Education, All Zonal Directors of Education, Heads of All National College of Education\n\n## Purpose\nDelegation of Powers on financial control in terms of Financial Regulation 135 - Year 2026 A schedule of delegation of functions (Annexure 1) is attached for Sec.135 under Expenditure Head 126.\n\n## Target audience\n\u2022 All Additional Secretaries / Chief Financial Officers / Director General (Planning)\n\u2022 Secretary General, Sri Lanka National Commission for UNESCO\n\u2022 All Chief Accountants\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 Heads of All National College of Education\n\n## Key requirements\n\u2022 These financial powers shall come into force from 01.01.2026.\n\n## Deadlines and dates\n\u2022 01.01.2026\n\n## Action items\n- These financial powers shall come into force from 01.01.2026.",
+        "mode": "fallback",
+        "language": "en",
+        "translations": {}
+      }
+    },
+    {
+      "id": "15-2026",
+      "mode": "fallback",
+      "seconds": 0.01,
+      "rouge1": {
+        "precision": 0.2777777777777778,
+        "recall": 0.47770700636942676,
+        "f1": 0.351288056206089
+      },
+      "rouge2": {
+        "precision": 0.12639405204460966,
+        "recall": 0.21794871794871795,
+        "f1": 0.16
+      },
+      "rougeL": {
+        "precision": 0.2074074074074074,
+        "recall": 0.35668789808917195,
+        "f1": 0.2622950819672131
+      },
+      "source": "Circular No.: 15 /2026\nAll Provincial Secretaries of Education\nAll Provincial Directors of Education\nAll Zonal Directors of Education\nAll Divisional Directors of Education\nAll the Heads of Venerable Theros of the Pirivena\nAll the Principals\nVesak Week of the Sri Buddha Years 2570\nActions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.\nImplement the Vesak Week programme from 26.05.2026 to 02.06.2026 in schools, NCE, pirivenas and teacher training colleges.",
+      "summary": {
+        "circularNumber": "15/2026",
+        "issuedDate": "26.05.2026",
+        "issuedBy": null,
+        "targetAudience": "All Provincial Secretaries of Education, All Provincial Directors of Education, All Zonal Directors of Education, All Divisional Directors of Education, All the Heads of Venerable Theros of the Pirivena, All the Principals",
+        "effectiveDate": null,
+        "title": "MOE Circular 15/2026: Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be cele...",
+        "sections": [
+          {
+            "heading": "Purpose",
+            "content": "Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara."
+          },
+          {
+            "heading": "Target audience",
+            "content": "\u2022 All Provincial Secretaries of Education\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 All Divisional Directors of Education\n\u2022 All the Heads of Venerable Theros of the Pirivena\n\u2022 All the Principals"
+          },
+          {
+            "heading": "Key requirements",
+            "content": "\u2022 Circular No : 15 /2026 All Provincial Secretaries of Education All Provincial Directors of Education All Zonal Directors of Education All Divisional Directors of Education All the Heads of Venerable Theros of the Pirivena All the Principals Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.\n\u2022 Implement the Vesak Week programme from 26.05.2026 to 02.06.2026 in schools, NCE, pirivenas and teacher training colleges."
+          },
+          {
+            "heading": "Deadlines and dates",
+            "content": "\u2022 26.05.2026\n\u2022 02.06.2026\n\u2022 27th of May 2026"
+          }
+        ],
+        "actionItems": [
+          "Circular No : 15 /2026 All Provincial Secretaries of Education All Provincial Directors of Education All Zonal Directors of Education All Divisional Directors of Education All the Heads of Venerable Theros of the Pirivena All the Principals Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.",
+          "Implement the Vesak Week programme from 26.05.2026 to 02.06.2026 in schools, NCE, pirivenas and teacher training colleges."
+        ],
+        "rawMarkdown": "# MOE Circular 15/2026: Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be cele...\n\n**Circular Number:** 15/2026\n**Issued Date:** 26.05.2026\n**Target Audience:** All Provincial Secretaries of Education, All Provincial Directors of Education, All Zonal Directors of Education, All Divisional Directors of Education, All the Heads of Venerable Theros of the Pirivena, All the Principals\n\n## Purpose\nVesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.\n\n## Target audience\n\u2022 All Provincial Secretaries of Education\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 All Divisional Directors of Education\n\u2022 All the Heads of Venerable Theros of the Pirivena\n\u2022 All the Principals\n\n## Key requirements\n\u2022 Circular No : 15 /2026 All Provincial Secretaries of Education All Provincial Directors of Education All Zonal Directors of Education All Divisional Directors of Education All the Heads of Venerable Theros of the Pirivena All the Principals Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.\n\u2022 Implement the Vesak Week programme from 26.05.2026 to 02.06.2026 in schools, NCE, pirivenas and teacher training colleges.\n\n## Deadlines and dates\n\u2022 26.05.2026\n\u2022 02.06.2026\n\u2022 27th of May 2026\n\n## Action items\n- Circular No : 15 /2026 All Provincial Secretaries of Education All Provincial Directors of Education All Zonal Directors of Education All Divisional Directors of Education All the Heads of Venerable Theros of the Pirivena All the Principals Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.\n- Implement the Vesak Week programme from 26.05.2026 to 02.06.2026 in schools, NCE, pirivenas and teacher training colleges.",
+        "mode": "fallback",
+        "language": "en",
+        "translations": {}
+      }
+    },
+    {
+      "id": "23-2026",
+      "mode": "fallback",
+      "seconds": 0.0,
+      "rouge1": {
+        "precision": 0.3602693602693603,
+        "recall": 0.6772151898734177,
+        "f1": 0.47032967032967027
+      },
+      "rouge2": {
+        "precision": 0.2195945945945946,
+        "recall": 0.4140127388535032,
+        "f1": 0.2869757174392936
+      },
+      "rougeL": {
+        "precision": 0.26936026936026936,
+        "recall": 0.5063291139240507,
+        "f1": 0.3516483516483517
+      },
+      "source": "Annexure 02\nRegister of the officers who served for more than 06 years in Education, Higher Education and Vocational Education / National Schools/Institutions under the Central Government - 2027\nPlease make sure that the details of all the officers who have completed the period of service stated under No. 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026)\nRegister of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027\nInclude names in descending order by longest service.",
+      "summary": {
+        "circularNumber": "23/2026",
+        "issuedDate": "31.12.2026",
+        "issuedBy": null,
+        "targetAudience": null,
+        "effectiveDate": "As at 31.12.2026",
+        "title": "MOE Circular 23/2026: Register of the officers who served for more than 06 years in Education, High...",
+        "sections": [
+          {
+            "heading": "Purpose",
+            "content": "Complete Annexure 02 registers of officers by length of service, with data as at 31.12.2026. Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026) Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027 Include names in descending order by longest service."
+          },
+          {
+            "heading": "Key requirements",
+            "content": "\u2022 Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026)\n\u2022 Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027\n\u2022 Include names in descending order by longest service.\n\u2022 Include officers with more than 6 years' service in central / national institutions."
+          },
+          {
+            "heading": "Deadlines and dates",
+            "content": "\u2022 31.12.2026"
+          }
+        ],
+        "actionItems": [
+          "Complete Annexure 02 register(s) with data as at 31.12.2026.",
+          "Include all officers meeting the service-period criteria in circular section 04.",
+          "Sort names by longest continuous service first.",
+          "Submit compiled registers through the Provincial Council or Zonal Office channel.",
+          "Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026)",
+          "Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027"
+        ],
+        "rawMarkdown": "# MOE Circular 23/2026: Register of the officers who served for more than 06 years in Education, High...\n\n**Circular Number:** 23/2026\n**Issued Date:** 31.12.2026\n**Effective Date:** As at 31.12.2026\n\n## Purpose\nComplete Annexure 02 registers of officers by length of service, with data as at 31.12.2026. Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026) Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027 Include names in descending order by longest service.\n\n## Key requirements\n\u2022 Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026)\n\u2022 Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027\n\u2022 Include names in descending order by longest service.\n\u2022 Include officers with more than 6 years' service in central / national institutions.\n\n## Deadlines and dates\n\u2022 31.12.2026\n\n## Action items\n- Complete Annexure 02 register(s) with data as at 31.12.2026.\n- Include all officers meeting the service-period criteria in circular section 04.\n- Sort names by longest continuous service first.\n- Submit compiled registers through the Provincial Council or Zonal Office channel.\n- Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026)\n- Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027",
+        "mode": "fallback",
+        "language": "en",
+        "translations": {}
+      }
+    },
+    {
+      "id": "44-2006i",
+      "mode": "fallback",
+      "seconds": 0.0,
+      "rouge1": {
+        "precision": 0.567741935483871,
+        "recall": 0.43564356435643564,
+        "f1": 0.4929971988795518
+      },
+      "rouge2": {
+        "precision": 0.2727272727272727,
+        "recall": 0.208955223880597,
+        "f1": 0.23661971830985912
+      },
+      "rougeL": {
+        "precision": 0.3419354838709677,
+        "recall": 0.2623762376237624,
+        "f1": 0.2969187675070028
+      },
+      "source": "Circular No. 2006/44 (i)\nSecretaries to the Provincial Public Service Commissions\nAll Chief Secretaries to the Provincial Councils\nAll Secretaries to the Provincial Ministries of Education\nAll Provincial Directors of Education\nAll Zonal Directors of Education\nProviding a Financial Incentive for Principals and Teachers serving in difficult schools\nThe Circular No. 2006/44 dated 27.11.2006 issued in relation to the above matter is amended as follows.\nAccordingly, the proceedings should be made to provide this allowance with effect from 01 April 2026 for officers serving in all National and Provincial Schools named as very difficult and difficult.\na. The Principals and Teachers in Very Difficult Service - Rs. 4000/- (Monthly)\nb. The Principals and Teachers in Difficult Service - Rs. 3000/- (Monthly)",
+      "summary": {
+        "circularNumber": "44/2006",
+        "issuedDate": "27.11.2006",
+        "issuedBy": null,
+        "targetAudience": "Secretaries to the Provincial Public Service Commissions, All Chief Secretaries to the Provincial Councils, All Secretaries to the Provincial Ministries of Education, All Provincial Directors of Education, All Zonal Directors of Education",
+        "effectiveDate": "01 April 2026",
+        "title": "MOE Circular 44/2006: Providing a Financial Incentive for Principals and Teachers serving in diffic...",
+        "sections": [
+          {
+            "heading": "Purpose",
+            "content": "Providing a Financial Incentive for Principals and Teachers serving in difficult schools The Circular No. 2006/44 dated 27.11.2006 issued in relation to the above matter is amended as follows."
+          },
+          {
+            "heading": "Target audience",
+            "content": "\u2022 Secretaries to the Provincial Public Service Commissions\n\u2022 All Chief Secretaries to the Provincial Councils\n\u2022 All Secretaries to the Provincial Ministries of Education\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education"
+          },
+          {
+            "heading": "Key requirements",
+            "content": "\u2022 Accordingly, the proceedings should be made to provide this allowance with effect from 01 April 2026 for officers serving in all National and Provincial Schools named as very difficult and difficult."
+          },
+          {
+            "heading": "Deadlines and dates",
+            "content": "\u2022 27.11.2006\n\u2022 01 April 2026"
+          }
+        ],
+        "actionItems": [
+          "Accordingly, the proceedings should be made to provide this allowance with effect from 01 April 2026 for officers serving in all National and Provincial Schools named as very difficult and difficult."
+        ],
+        "rawMarkdown": "# MOE Circular 44/2006: Providing a Financial Incentive for Principals and Teachers serving in diffic...\n\n**Circular Number:** 44/2006\n**Issued Date:** 27.11.2006\n**Target Audience:** Secretaries to the Provincial Public Service Commissions, All Chief Secretaries to the Provincial Councils, All Secretaries to the Provincial Ministries of Education, All Provincial Directors of Education, All Zonal Directors of Education\n**Effective Date:** 01 April 2026\n\n## Purpose\nProviding a Financial Incentive for Principals and Teachers serving in difficult schools The Circular No. 2006/44 dated 27.11.2006 issued in relation to the above matter is amended as follows.\n\n## Target audience\n\u2022 Secretaries to the Provincial Public Service Commissions\n\u2022 All Chief Secretaries to the Provincial Councils\n\u2022 All Secretaries to the Provincial Ministries of Education\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\n## Key requirements\n\u2022 Accordingly, the proceedings should be made to provide this allowance with effect from 01 April 2026 for officers serving in all National and Provincial Schools named as very difficult and difficult.\n\n## Deadlines and dates\n\u2022 27.11.2006\n\u2022 01 April 2026\n\n## Action items\n- Accordingly, the proceedings should be made to provide this allowance with effect from 01 April 2026 for officers serving in all National and Provincial Schools named as very difficult and difficult.",
+        "mode": "fallback",
+        "language": "en",
+        "translations": {}
+      }
+    },
+    {
+      "id": "44-2025",
+      "mode": "fallback",
+      "seconds": 0.0,
+      "rouge1": {
+        "precision": 0.4854368932038835,
+        "recall": 0.2976190476190476,
+        "f1": 0.36900369003690037
+      },
+      "rouge2": {
+        "precision": 0.3235294117647059,
+        "recall": 0.19760479041916168,
+        "f1": 0.24535315985130113
+      },
+      "rougeL": {
+        "precision": 0.4368932038834951,
+        "recall": 0.26785714285714285,
+        "f1": 0.33210332103321033
+      },
+      "source": "Circular No:- 44/2025\nAll Chief Secretaries to Provincial Councils\nAll Secretaries to Provincial Ministries of Education\nAll Provincial Directors of Education\nAll Zonal Directors of Education\nAll Principals of National Schools\nAll Presidents of National Colleges of Education\nDuty Hours of Non-academic Staff employed at National Schools, National Colleges of Education, Teacher Training Colleges and Teacher Development Centers\nIssued in accordance with Public Administration Circulars 9/2006, 27/2013, 08/2014 and 29/2017.\nSecondary-level officers serve 7 hours 45 minutes per day; junior staff 8 hours 45 minutes.",
+      "summary": {
+        "circularNumber": "44/2025",
+        "issuedDate": null,
+        "issuedBy": null,
+        "targetAudience": "All Chief Secretaries to Provincial Councils, All Secretaries to Provincial Ministries of Education, All Provincial Directors of Education, All Zonal Directors of Education, All Principals of National Schools, All Presidents of National Colleges of Education",
+        "effectiveDate": null,
+        "title": "MOE Circular 44/2025: Duty Hours of Non-academic Staff employed at National Schools, National Colle...",
+        "sections": [
+          {
+            "heading": "Purpose",
+            "content": "Duty Hours of Non-academic Staff employed at National Schools, National Colleges of Education, Teacher Training Colleges and Teacher Development Centers Issued in accordance with Public Administration Circulars 9/2006, 27/2013, 08/2014 and 29/2017."
+          },
+          {
+            "heading": "Target audience",
+            "content": "\u2022 All Chief Secretaries to Provincial Councils\n\u2022 All Secretaries to Provincial Ministries of Education\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 All Principals of National Schools\n\u2022 All Presidents of National Colleges of Education"
+          }
+        ],
+        "actionItems": [
+          "Review the full circular text and confirm requirements with the original PDF."
+        ],
+        "rawMarkdown": "# MOE Circular 44/2025: Duty Hours of Non-academic Staff employed at National Schools, National Colle...\n\n**Circular Number:** 44/2025\n**Target Audience:** All Chief Secretaries to Provincial Councils, All Secretaries to Provincial Ministries of Education, All Provincial Directors of Education, All Zonal Directors of Education, All Principals of National Schools, All Presidents of National Colleges of Education\n\n## Purpose\nDuty Hours of Non-academic Staff employed at National Schools, National Colleges of Education, Teacher Training Colleges and Teacher Development Centers Issued in accordance with Public Administration Circulars 9/2006, 27/2013, 08/2014 and 29/2017.\n\n## Target audience\n\u2022 All Chief Secretaries to Provincial Councils\n\u2022 All Secretaries to Provincial Ministries of Education\n\u2022 All Provincial Directors of Education\n\u2022 All Zonal Directors of Education\n\u2022 All Principals of National Schools\n\u2022 All Presidents of National Colleges of Education\n\n## Action items\n- Review the full circular text and confirm requirements with the original PDF.",
+        "mode": "fallback",
+        "language": "en",
+        "translations": {}
+      }
+    }
+  ]
+}

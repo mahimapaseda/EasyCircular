@@ -13,7 +13,9 @@ few-shot pool, so the model never sees its own reference summary.
 from __future__ import annotations
 
 import argparse
+import copy
 import json
+import logging
 import os
 import re
 import sys
@@ -133,11 +135,40 @@ def _fallback_reason(llm_error: str | None) -> str | None:
     return "llm-error"
 
 
-def evaluate(*, use_llm: bool, summarize_module, fallback_summarize, summarize_text) -> list[dict]:
+class _RecordingHandler(logging.Handler):
+    def __init__(self) -> None:
+        super().__init__(level=logging.WARNING)
+        self.messages: list[str] = []
+
+    def emit(self, record: logging.LogRecord) -> None:
+        self.messages.append(record.getMessage())
+
+
+def evaluate(
+    *,
+    use_llm: bool,
+    summarize_module,
+    fallback_summarize,
+    summarize_text,
+    save_summaries: bool = False,
+) -> list[dict]:
     rows: list[dict] = []
     examples = load_gold_examples()
     full_pool = list(summarize_module._load_fewshot_examples()) if use_llm else []
     original_loader = summarize_module._load_fewshot_examples
+    original_llm = summarize_module.llm_summarize
+    drafts: list[dict] = []
+
+    def recording_llm(*args, **kwargs):
+        result = original_llm(*args, **kwargs)
+        drafts.append(copy.deepcopy(result[0]))
+        return result
+
+    recorder = _RecordingHandler()
+    summarize_logger = logging.getLogger("easycircular.ai.summarize")
+    if save_summaries:
+        summarize_module.llm_summarize = recording_llm
+        summarize_logger.addHandler(recorder)
     try:
         for example in examples:
             text = str(example.get("source_excerpt") or "")
@@ -145,6 +176,8 @@ def evaluate(*, use_llm: bool, summarize_module, fallback_summarize, summarize_t
             example_id = example.get("id")
             started = time.perf_counter()
             extra: dict = {}
+            drafts.clear()
+            recorder.messages.clear()
             if use_llm:
                 held_out = [ex for ex in full_pool if ex.get("id") != example_id]
                 summarize_module._load_fewshot_examples = lambda pool=held_out: pool
@@ -174,10 +207,18 @@ def evaluate(*, use_llm: bool, summarize_module, fallback_summarize, summarize_t
                 "rouge2": rouge_n(candidate, reference, 2),
                 "rougeL": rouge_l(candidate, reference),
             }
+            if save_summaries:
+                row["source"] = text
+                row["summary"] = summary
+                if use_llm and mode != "llm" and drafts:
+                    row["rejectedDraft"] = drafts[-1]
+                    row["rejectionLog"] = list(recorder.messages)
             rows.append(row)
             print(f"  scored {example_id} mode={mode} ({row['seconds']}s)", flush=True)
     finally:
         summarize_module._load_fewshot_examples = original_loader
+        summarize_module.llm_summarize = original_llm
+        summarize_logger.removeHandler(recorder)
     return rows
 
 
@@ -212,6 +253,12 @@ def main() -> int:
         help="Override the model name for the chosen provider (Ollama default llama3.2:3b)",
     )
     parser.add_argument("--out", type=Path, default=REPORT_PATH, help="Report JSON path")
+    parser.add_argument(
+        "--save-summaries",
+        action="store_true",
+        help="Store source text, served summary and any rejected LLM draft per circular "
+        "(input for scripts/factcheck.py)",
+    )
     args = parser.parse_args()
 
     # Load .env first, then override provider so --provider ollama stays local.
@@ -225,6 +272,7 @@ def main() -> int:
         summarize_module=summarize_module,
         fallback_summarize=fallback_summarize,
         summarize_text=summarize_text,
+        save_summaries=args.save_summaries,
     )
     if not rows:
         print("No gold few-shot files found in", FEWSHOT_DIR)

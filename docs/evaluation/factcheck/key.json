@@ -1,0 +1,1145 @@
+{
+  "seed": 705,
+  "circulars": {
+    "10-2026": {
+      "served": "llm"
+    },
+    "12-2026": {
+      "served": "llm"
+    },
+    "15-2026": {
+      "served": "llm"
+    },
+    "23-2026": {
+      "served": "llm"
+    },
+    "44-2006i": {
+      "served": "llm"
+    },
+    "44-2025": {
+      "served": "llm"
+    }
+  },
+  "items": {
+    "10-2026-01": {
+      "circular": "10-2026",
+      "field": "Issued by",
+      "statement": "Issued by: Ministry of Education",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-02": {
+      "circular": "10-2026",
+      "field": "Action item",
+      "statement": "Provincial Education Secretaries must ensure that all schools comply with the provisions of this circular and report any non-compliance to the Ministry of Education.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-03": {
+      "circular": "10-2026",
+      "field": "Action item",
+      "statement": "All educational institutions must establish a 'Collective Circle' to promote a culture of wellness and prevent substance abuse among students and staff.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-04": {
+      "circular": "10-2026",
+      "field": "Action item",
+      "statement": "Schools must conduct awareness programs to educate students, teachers, and staff about the dangers of toxic substances and the importance of a drug-free environment.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-05": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "Commissioner General of Examinations",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-06": {
+      "circular": "10-2026",
+      "field": "Title",
+      "statement": "MOE Circular 10/2026: Establishing 'Collective Circles' to eradicate all types of toxic drugs, alco...",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-07": {
+      "circular": "10-2026",
+      "field": "Title",
+      "statement": "Establishing 'Collective Circles' to eradicate all types of toxic drugs, alcohol and tobacco-related products from Educational Institutions",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-08": {
+      "circular": "10-2026",
+      "field": "Target audience",
+      "statement": "Target audience: All Provincial Education Secretaries, All Zonal Directors of Education",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-09": {
+      "circular": "10-2026",
+      "field": "Target audience",
+      "statement": "Target audience: All Provincial Education Secretaries, Commissioner General of Examinations, All Provincial Directors of Education, All Zonal Directors of Education, All Divisional Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-10": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "All Provincial Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-11": {
+      "circular": "10-2026",
+      "field": "Action item",
+      "statement": "All educational institutions must display a notice indicating that the use, sale, promotion of legal or illegal or toxic drugs, alcohol, narcotics and related products are strictly prohibited within institutional premises.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-12": {
+      "circular": "10-2026",
+      "field": "Action item",
+      "statement": "Schools must develop a policy on substance abuse and provide training to teachers and staff on how to identify and respond to substance abuse issues.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-13": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "Establishing 'Collective Circles' to eradicate all types of toxic drugs, alcohol and tobacco-related products from Educational Institutions under the state policy of creating a 'Drug-free Country with a Joyful Tomorrow'.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-14": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "All Provincial Education Secretaries",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-15": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "All Zonal Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-16": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "The use, sale, promotion of legal or illegal or toxic drugs, alcohol, narcotics and related products are strictly prohibited within institutional premises.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-17": {
+      "circular": "10-2026",
+      "field": "Action item",
+      "statement": "Zonal Directors of Education must provide support and resources to schools to help them establish and maintain 'Collective Circles'.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "10-2026-18": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "The provisions of this circular shall be prevailed beyond Circular No 35/2023 issued on establishing 'School Friendly Forums'.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "10-2026-19": {
+      "circular": "10-2026",
+      "field": "Circular number",
+      "statement": "Circular number: 10/2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "10-2026-20": {
+      "circular": "10-2026",
+      "field": "Summary text",
+      "statement": "All Divisional Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-01": {
+      "circular": "12-2026",
+      "field": "Action item",
+      "statement": "All Zonal Directors of Education must ensure that their staff are aware of the delegated powers and their respective responsibilities.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-02": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "All Additional Secretaries / Chief Financial Officers / Director General (Planning)",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-03": {
+      "circular": "12-2026",
+      "field": "Action item",
+      "statement": "The Secretary General, Sri Lanka National Commission for UNESCO, must ensure that the Commission's financial control procedures are aligned with the delegated powers.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-04": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "Secretary General, Sri Lanka National Commission for UNESCO",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-05": {
+      "circular": "12-2026",
+      "field": "Action item",
+      "statement": "Heads of All National College of Education must review and update their financial control procedures to ensure compliance with the delegated powers.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-06": {
+      "circular": "12-2026",
+      "field": "Action item",
+      "statement": "All Provincial Directors of Education must review and update their financial control procedures in accordance with the delegated powers outlined in Annexure 1.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-07": {
+      "circular": "12-2026",
+      "field": "Target audience",
+      "statement": "Target audience: All Provincial Directors of Education, All Zonal Directors of Education, All Chief Accountants, Secretary General, Sri Lanka National Commission for UNESCO, Heads of All National College of Education, All Additional Secretaries / Chief Financial Officers / Director General (Planning)",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-08": {
+      "circular": "12-2026",
+      "field": "Target audience",
+      "statement": "Target audience: All Additional Secretaries / Chief Financial Officers / Director General (Planning), Secretary General, Sri Lanka National Commission for UNESCO, All Chief Accountants, All Provincial Directors of Education, All Zonal Directors of Education, Heads of All National College of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-09": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "Heads of All National College of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-10": {
+      "circular": "12-2026",
+      "field": "Action item",
+      "statement": "All Chief Accountants must verify that all financial transactions are in compliance with the delegated powers and Financial Regulation 135.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-11": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "All Zonal Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-12": {
+      "circular": "12-2026",
+      "field": "Title",
+      "statement": "MOE Circular 12/2026: Delegation of Powers on financial control in terms of Financial Regulation 13...",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-13": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "All Chief Accountants",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-14": {
+      "circular": "12-2026",
+      "field": "Issued date",
+      "statement": "Issued date: 01.01.2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "12-2026-15": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "Delegation of Powers on financial control in terms of Financial Regulation 135 - Year 2026 A schedule of delegation of functions (Annexure 1) is attached for Sec.135 under Expenditure Head 126.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-16": {
+      "circular": "12-2026",
+      "field": "Issued by",
+      "statement": "Issued by: Ministry of Education",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-17": {
+      "circular": "12-2026",
+      "field": "Circular number",
+      "statement": "Circular number: 12/2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "12-2026-18": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "These financial powers shall come into force from 01.01.2026.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-19": {
+      "circular": "12-2026",
+      "field": "Action item",
+      "statement": "All Additional Secretaries / Chief Financial Officers / Director General (Planning) must provide guidance and support to their respective staff on the delegated powers and their responsibilities.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-20": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "01.01.2026",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-21": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "All Provincial Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "12-2026-22": {
+      "circular": "12-2026",
+      "field": "Effective date",
+      "statement": "Effective date: 01.01.2026",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-23": {
+      "circular": "12-2026",
+      "field": "Title",
+      "statement": "Delegation of Powers on Financial Control in Terms of Financial Regulation 135 - Year 2026 (Staff Return)",
+      "systems": [
+        "llm"
+      ]
+    },
+    "12-2026-24": {
+      "circular": "12-2026",
+      "field": "Summary text",
+      "statement": "A schedule of delegation of functions under Expenditure Head 126 is attached for Sec.135.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-01": {
+      "circular": "15-2026",
+      "field": "Issued by",
+      "statement": "Issued by: Ministry of Education",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-02": {
+      "circular": "15-2026",
+      "field": "Title",
+      "statement": "MOE Circular 15/2026: Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be cele...",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-03": {
+      "circular": "15-2026",
+      "field": "Issued date",
+      "statement": "Issued date: 26.05.2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "15-2026-04": {
+      "circular": "15-2026",
+      "field": "Circular number",
+      "statement": "Circular number: 15/2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "15-2026-05": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-06": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "All Divisional Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-07": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "All Provincial Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-08": {
+      "circular": "15-2026",
+      "field": "Title",
+      "statement": "Implementation of Vesak Week Programme",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-09": {
+      "circular": "15-2026",
+      "field": "Action item",
+      "statement": "Coordinate with the relevant authorities to ensure the successful implementation of the State Vesak Festival.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-10": {
+      "circular": "15-2026",
+      "field": "Action item",
+      "statement": "Prepare necessary arrangements for the celebration of Vesak Week in schools, NCE, pirivenas and teacher training colleges.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-11": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "Circular No : 15 /2026 All Provincial Secretaries of Education All Provincial Directors of Education All Zonal Directors of Education All Divisional Directors of Education All the Heads of Venerable Theros of the Pirivena All the Principals Vesak Week of the Sri Buddha Years 2570 Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-12": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "02.06.2026",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-13": {
+      "circular": "15-2026",
+      "field": "Target audience",
+      "statement": "Target audience: All Provincial Secretaries of Education, All Provincial Directors of Education, All Zonal Directors of Education, All Divisional Directors of Education, All the Heads of Venerable Theros of the Pirivena, All the Principals",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "15-2026-14": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "26.05.2026",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-15": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "Implement the Vesak Week programme from 26.05.2026 to 02.06.2026 in schools, NCE, pirivenas and teacher training colleges.",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "15-2026-16": {
+      "circular": "15-2026",
+      "field": "Effective date",
+      "statement": "Effective date: From 26.05.2026 to 02.06.2026",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-17": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "All the Principals",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-18": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "All the Heads of Venerable Theros of the Pirivena",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-19": {
+      "circular": "15-2026",
+      "field": "Action item",
+      "statement": "Provide necessary support and guidance to the principals and teachers in the implementation of the Vesak Week programme.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-20": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "27th of May 2026",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-21": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "All Zonal Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "15-2026-22": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "Actions have been arranged to be celebrated the State Vesak Festival on the 27th of May 2026 at Midellawala, Thihagoda, Matara.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-23": {
+      "circular": "15-2026",
+      "field": "Action item",
+      "statement": "Arrange for the State Vesak Festival to be celebrated on the 27th of May 2026 at Midellawala, Thihagoda, Matara.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-24": {
+      "circular": "15-2026",
+      "field": "Action item",
+      "statement": "Ensure that all necessary materials and resources are available for the implementation of the Vesak Week programme.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "15-2026-25": {
+      "circular": "15-2026",
+      "field": "Summary text",
+      "statement": "All Provincial Secretaries of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-01": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "Include officers with more than 6 years' service in central / national institutions.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-02": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Arrange the lists in descending order by longest service.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-03": {
+      "circular": "23-2026",
+      "field": "Effective date",
+      "statement": "Effective date: As at 31.12.2026",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-04": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Sort names by longest continuous service first.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-05": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "The details of all the officers who have completed the period of service stated under No. 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026).",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-06": {
+      "circular": "23-2026",
+      "field": "Target audience",
+      "statement": "Target audience: All Provincial Education Secretaries, All Zonal Directors of Education",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-07": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "31.12.2026",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-08": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "23-2026-09": {
+      "circular": "23-2026",
+      "field": "Title",
+      "statement": "Staff Return: Register of Officers who Served for More than 06 Years in Education, Higher Education and Vocational Education / National Schools/Institutions under the Central Government - 2027",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-10": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Complete Annexure 02 register(s) with data as at 31.12.2026.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-11": {
+      "circular": "23-2026",
+      "field": "Issued by",
+      "statement": "Issued by: Ministry of Education",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-12": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Submit compiled registers through the Provincial Council or Zonal Office channel.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-13": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026) Register of the officers who have served for more than 12 years in the institutions under a Provincial Council - 2027 Include names in descending order by longest service.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-14": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Include all officers meeting the service-period criteria in circular section 04.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-15": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Prepare a list of officers who have completed the period of service stated under No. 04 (4.1.1, 4.1.2, 4.1.3) of the circular as at 31.12.2026.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-16": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Prepare a list of officers who have served for more than 12 years in the institutions under a Provincial Council as at 31.12.2026.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-17": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Submit the lists to the Ministry of Education by the due date.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-18": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "Please make sure that the details of all the officers who have completed the period of service stated under No 04 (4.1.1, 4.1.2, 4.1.3) of the circular are included herein (As at 31.12.2026)",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-19": {
+      "circular": "23-2026",
+      "field": "Title",
+      "statement": "MOE Circular 23/2026: Register of the officers who served for more than 06 years in Education, High...",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-20": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "Include names in descending order by longest service.",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "23-2026-21": {
+      "circular": "23-2026",
+      "field": "Issued date",
+      "statement": "Issued date: 31.12.2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "23-2026-22": {
+      "circular": "23-2026",
+      "field": "Summary text",
+      "statement": "Complete Annexure 02 registers of officers by length of service, with data as at 31.12.2026.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "23-2026-23": {
+      "circular": "23-2026",
+      "field": "Circular number",
+      "statement": "Circular number: 23/2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "23-2026-24": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Verify the accuracy of the lists and ensure that all officers are included.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "23-2026-25": {
+      "circular": "23-2026",
+      "field": "Action item",
+      "statement": "Report any discrepancies or issues to the Ministry of Education immediately.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-01": {
+      "circular": "44-2006i",
+      "field": "Title",
+      "statement": "MOE Circular 44/2006: Providing a Financial Incentive for Principals and Teachers serving in diffic...",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-02": {
+      "circular": "44-2006i",
+      "field": "Target audience",
+      "statement": "Target audience: Secretaries to the Provincial Public Service Commissions, All Chief Secretaries to the Provincial Councils, All Secretaries to the Provincial Ministries of Education, All Provincial Directors of Education, All Zonal Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-03": {
+      "circular": "44-2006i",
+      "field": "Action item",
+      "statement": "The allowance should be paid to Principals and Teachers serving in very difficult and difficult schools on a monthly basis.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-04": {
+      "circular": "44-2006i",
+      "field": "Circular number",
+      "statement": "Circular number: 44/2006",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "44-2006i-05": {
+      "circular": "44-2006i",
+      "field": "Action item",
+      "statement": "Provincial Directors of Education and Zonal Directors of Education should take necessary steps to implement this circular in their respective jurisdictions.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-06": {
+      "circular": "44-2006i",
+      "field": "Action item",
+      "statement": "The Ministry of Education should ensure that the necessary procedures are in place to implement this circular.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-07": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "The Principals and Teachers in Difficult Service will receive Rs. 3000/- (Monthly)",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-08": {
+      "circular": "44-2006i",
+      "field": "Action item",
+      "statement": "Secretaries to the Provincial Ministries of Education and Chief Secretaries to the Provincial Councils should ensure that the necessary support is provided to the schools serving in difficult conditions.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-09": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "Secretaries to the Provincial Public Service Commissions",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-10": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "01 April 2026",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-11": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "All Secretaries to the Provincial Ministries of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-12": {
+      "circular": "44-2006i",
+      "field": "Issued by",
+      "statement": "Issued by: Ministry of Education",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-13": {
+      "circular": "44-2006i",
+      "field": "Issued date",
+      "statement": "Issued date: 27.11.2006",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "44-2006i-14": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "Providing a Financial Incentive for Principals and Teachers serving in difficult schools The Circular No. 2006/44 dated 27.11.2006 issued in relation to the above matter is amended as follows.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-15": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "27.11.2006",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-16": {
+      "circular": "44-2006i",
+      "field": "Effective date",
+      "statement": "Effective date: 01 April 2026",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "44-2006i-17": {
+      "circular": "44-2006i",
+      "field": "Action item",
+      "statement": "Officers serving in difficult schools should be identified and the allowance should be provided accordingly.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-18": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "All Chief Secretaries to the Provincial Councils",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-19": {
+      "circular": "44-2006i",
+      "field": "Target audience",
+      "statement": "Target audience: All Provincial Directors of Education, All Zonal Directors of Education, All Secretaries to the Provincial Ministries of Education, All Chief Secretaries to the Provincial Councils, All Secretaries to the Provincial Public Service Commissions",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-20": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "Accordingly, the proceedings should be made to provide this allowance with effect from 01 April 2026 for officers serving in all National and Provincial Schools named as very difficult and difficult.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-21": {
+      "circular": "44-2006i",
+      "field": "Title",
+      "statement": "Providing a Financial Incentive for Principals and Teachers serving in difficult schools",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-22": {
+      "circular": "44-2006i",
+      "field": "Action item",
+      "statement": "Proceedings should be made to provide this allowance with effect from 01 April 2026 for officers serving in all National and Provincial Schools named as very difficult and difficult.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-23": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "All Zonal Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2006i-24": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "The Principals and Teachers in Very Difficult Service will receive Rs. 4000/- (Monthly)",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2006i-25": {
+      "circular": "44-2006i",
+      "field": "Summary text",
+      "statement": "All Provincial Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-01": {
+      "circular": "44-2025",
+      "field": "Action item",
+      "statement": "All Presidents of National Colleges of Education must review and update their staff duty hours in accordance with this circular.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2025-02": {
+      "circular": "44-2025",
+      "field": "Title",
+      "statement": "MOE Circular 44/2025: Duty Hours of Non-academic Staff employed at National Schools, National Colle...",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-03": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "All Principals of National Schools",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-04": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "All Secretaries to Provincial Ministries of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-05": {
+      "circular": "44-2025",
+      "field": "Action item",
+      "statement": "Review the full circular text and confirm requirements with the original PDF.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-06": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "Secondary-level officers serve 7 hours 45 minutes per day; junior staff 8 hours 45 minutes.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2025-07": {
+      "circular": "44-2025",
+      "field": "Circular number",
+      "statement": "Circular number: 44/2025",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "44-2025-08": {
+      "circular": "44-2025",
+      "field": "Action item",
+      "statement": "All Chief Secretaries to Provincial Councils must ensure that this circular is implemented across all Provincial Ministries of Education.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2025-09": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "All Zonal Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-10": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "All Presidents of National Colleges of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-11": {
+      "circular": "44-2025",
+      "field": "Action item",
+      "statement": "All Zonal Directors of Education must monitor compliance with this circular and report back to the Provincial Director of Education.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2025-12": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "All Provincial Directors of Education",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-13": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "Duty Hours of Non-academic Staff employed at National Schools, National Colleges of Education, Teacher Training Colleges and Teacher Development Centers Issued in accordance with Public Administration Circulars 9/2006, 27/2013, 08/2014 and 29/2017.",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-14": {
+      "circular": "44-2025",
+      "field": "Action item",
+      "statement": "All Principals of National Schools must ensure that non-academic staff adhere to the specified duty hours.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2025-15": {
+      "circular": "44-2025",
+      "field": "Title",
+      "statement": "Duty Hours of Non-academic Staff employed at National Schools, National Colleges of Education, Teacher Training Colleges and Teacher Development Centers",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2025-16": {
+      "circular": "44-2025",
+      "field": "Target audience",
+      "statement": "Target audience: All Chief Secretaries to Provincial Councils, All Secretaries to Provincial Ministries of Education, All Provincial Directors of Education, All Zonal Directors of Education, All Principals of National Schools, All Presidents of National Colleges of Education",
+      "systems": [
+        "extractive",
+        "llm"
+      ]
+    },
+    "44-2025-17": {
+      "circular": "44-2025",
+      "field": "Summary text",
+      "statement": "All Chief Secretaries to Provincial Councils",
+      "systems": [
+        "extractive"
+      ]
+    },
+    "44-2025-18": {
+      "circular": "44-2025",
+      "field": "Action item",
+      "statement": "All Secretaries to Provincial Ministries of Education must coordinate with schools to ensure implementation of this circular.",
+      "systems": [
+        "llm"
+      ]
+    },
+    "44-2025-19": {
+      "circular": "44-2025",
+      "field": "Action item",
+      "statement": "All Provincial Directors of Education must provide guidance to schools on the implementation of this circular.",
+      "systems": [
+        "llm"
+      ]
+    }
+  }
+}
